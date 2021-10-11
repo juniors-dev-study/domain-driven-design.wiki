@@ -3,3 +3,10 @@ BC 는 하나의 모듈로 분리
 Aggregate 는 하나의 패키지
 
 BC 간의 통신은 API 등으로
+
+Event 는 Spring 에서 제공하는 것으로 사용 (ApplicationEventPublisher)
+
+kotlin + spring data jdbc
+
+
+front 는 모듈을 하나 새로
