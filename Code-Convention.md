@@ -18,3 +18,7 @@ front 는 모듈을 하나 새로
 db 는 h2(test) / real(local/real)
 
 패키지 구조 - 기본틀은 yobi
+
+인증은
+user 모듈에서 로그인하고 정보를 쿠키에 담고
+article 같은 모듈에서 쿠키에 있는걸 user 에 요청
