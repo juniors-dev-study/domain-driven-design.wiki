@@ -10,3 +10,11 @@ kotlin + spring data jdbc
 
 
 front 는 모듈을 하나 새로
+
+테스트는 h2
+로컬은 dev
+
+환경은 local / test / real
+db 는 h2(test) / real(local/real)
+
+패키지 구조 - 기본틀은 yobi
